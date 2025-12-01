@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8" />
+    <title>Bab 2 - Flashcard Kosakata Jepang</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #fefefe, #eaf3ff);
+            overflow-y: auto;
+        }
+
+
+        /* Hiasan sakura jatuh */
+        .sakura {
+            position: absolute;
+            top: -40px;
+            font-size: 22px;
+            animation: fall 6s linear infinite;
+            opacity: 0.8;
+        }
+        @keyframes fall {
+            0% { transform: translateY(-50px) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(700px) rotate(360deg); opacity: 0; }
+        }
+
+
+        h1 {
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+
+        .jp-text {
+            font-family: "Yu Mincho", serif;
+            font-size: 18px;
+            margin-bottom: 20px;
+            opacity: 0.7;
+        }
+
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            perspective: 1000px;
+        }
+
+
+        .card {
+            width: 180px;
+            height: 120px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            cursor: pointer;
+            transition: transform 0.4s;
+            position: relative;
+            transform-style: preserve-3d;
+        }
+        .card.flip {
+            transform: rotateY(180deg);
+        }
+
+
+        .front, .back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+        }
+
+
+        .front {
+            background: white;
+        }
+        .back {
+            transform: rotateY(180deg);
+            background: #ffeaa7;
+        }
+        .back small {
+            font-size: 14px;
+            margin-top: 5px;
+            opacity: 0.8;
+        }
+
+
+        .home-btn {
+            margin-top: 30px;
+            padding: 10px 20px;
+            background: #6c5ce7;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .home-btn:hover {
+            background: #4834d4;
+            transform: scale(1.05);
+        }
+
+
+        .bottom-deco {
+            margin-top: 30px;
+            font-size: 22px;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+
+    <!-- Sakura -->
+    <div class="sakura" style="left: 20%;">🌸</div>
+    <div class="sakura" style="left: 55%; animation-delay: 1s;">🌸</div>
+    <div class="sakura" style="left: 80%; animation-delay: 2s;">🌸</div>
+
+
+    <h1>📗 Bab 5 – Flashcard Kosakata</h1>
+    <div class="jp-text">「努力はゆっくりでも、必ず力になる」<br>Usaha itu meski pelan, tetap akan menjadi kekuatanmu.</div>
+
+
+    <div class="container">
+
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">明るい</div>
+        <div class="back">Terang<br><small>あかるい</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">明ける</div>
+        <div class="back">Fajar, mulai<br><small>あける</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">不明</div>
+        <div class="back">Tidak jelas, tidak diketahui<br><small>ふめい</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">明治</div>
+        <div class="back">Zaman Meiji<br><small>めいじ</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">判明する</div>
+        <div class="back">Menyelidiki, membuktikan<br><small>はんめいする</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">休み</div>
+        <div class="back">Istirahat, libur<br><small>やすみ</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">休日</div>
+        <div class="back">Hari libur<br><small>きゅうじつ</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">一休み</div>
+        <div class="back">Rehat sejenak<br><small>ひとやすみ</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">昼休み</div>
+        <div class="back">Istirahat siang<br><small>ひるやすみ</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">定休</div>
+        <div class="back">Libur rutin<br><small>ていきゅう</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">体育</div>
+        <div class="back">Olah raga<br><small>たいいく</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">体力</div>
+        <div class="back">Kekuatan fisik<br><small>たいりょく</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">団体</div>
+        <div class="back">Organisasi<br><small>だんたい</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">全体</div>
+        <div class="back">Seluruh<br><small>ぜんたい</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">一体</div>
+        <div class="back">Sebenarnya...?<br><small>いったい</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">大好き</div>
+        <div class="back">Sangat suka<br><small>だいすき</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">好物</div>
+        <div class="back">Makanan favorit<br><small>こうぶつ</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">お好み焼き</div>
+        <div class="back">Okonomiyaki<br><small>おこのみやき</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">同好</div>
+        <div class="back">Kesukaan yang sama<br><small>どうこう</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">男の子</div>
+        <div class="back">Anak laki-laki<br><small>おとこのこ</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">男子</div>
+        <div class="back">Anak laki-laki<br><small>だんし</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">男性</div>
+        <div class="back">Laki-laki<br><small>だんせい</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">長男</div>
+        <div class="back">Putra tertua<br><small>ちょうなん</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">小林</div>
+        <div class="back">Kobayashi<br><small>こばやし</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">林業</div>
+        <div class="back">Perhutanan<br><small>りんぎょう</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">山林</div>
+        <div class="back">Hutan pegunungan<br><small>さんりん</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">竹林</div>
+        <div class="back">Hutan bambu<br><small>ちくりん</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">森田</div>
+        <div class="back">Morita<br><small>もりた</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">森林</div>
+        <div class="back">Hutan rimba<br><small>しんりん</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">大森</div>
+        <div class="back">Rimba luas<br><small>おおもり</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">この間</div>
+        <div class="back">Waktu itu<br><small>このあいだ</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">間に合う</div>
+        <div class="back">Tepat waktu<br><small>まにあう</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">一年間</div>
+        <div class="back">Selama satu tahun<br><small>いちねんかん</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">時間</div>
+        <div class="back">Waktu, jam<br><small>じかん</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">期間</div>
+        <div class="back">Periode<br><small>きかん</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">田畑</div>
+        <div class="back">Lahan sawah<br><small>たばた</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">花畑</div>
+        <div class="back">Padang bunga<br><small>はなばたけ</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">茶畑</div>
+        <div class="back">Kebun teh<br><small>ちゃばたけ</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">山畑</div>
+        <div class="back">Lahan pegunungan<br><small>やまはた</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">岩山</div>
+        <div class="back">Gunung karang<br><small>いわやま</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">岩石</div>
+        <div class="back">Batu karang<br><small>がんせき</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">岩手</div>
+        <div class="back">Iwate<br><small>いわて</small></div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('flip')">
+        <div class="front">岩間</div>
+        <div class="back">Sela-sela karang<br><small>いわま</small></div>
+    </div>
+
+</div>
+<button class="home-btn" onclick="location.href='index.html'">⬅️ Kembali ke Menu</button>
+
+
+    <div class="bottom-deco">🗾努力はゆっくりでも、必ず力になる🎐</div>
+
+
+</body>
+</html>
+
+
+
